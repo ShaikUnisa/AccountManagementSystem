@@ -1,0 +1,6 @@
+public with sharing class AccountListController {
+    public List<Account> accList{get; set;}
+    public AccountListController (){
+    accList=[Select Id,Name,Phone,Industry,Type,Active__c from Account Limit 5];
+    }
+}
